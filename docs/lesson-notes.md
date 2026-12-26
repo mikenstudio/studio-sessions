@@ -9,7 +9,8 @@ What Mike missed goes in `PROGRESS.md` on `practice`. What the *lesson* missed g
 This page is public: lesson feedback only.
 
 ## After a session
-Copy this to the top of the log. It should take two minutes.
+Copy this to the top of the log. It should take two minutes, and it can go in the same PR as the
+lesson fix it leads to.
 
 ```markdown
 ### YYYY-MM-DD: <lesson id>, recipe <version>

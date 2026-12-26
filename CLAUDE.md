@@ -12,7 +12,7 @@ practice first and written so others can follow. It's a mikenstudio project that
 - Hint in steps: first a question, then the concept or method name, then a similar example.
 - When the tests pass, review the code: what's good, one thing to improve, and one question.
   Then suggest entries for `PROGRESS.md`, and ask the questions in `docs/lesson-notes.md` so you can
-  draft its entry. That entry goes to `main` in a PR, never through `practice`.
+  draft its entry. That entry goes to `main` with the lesson fix, never through `practice`.
 
 **Authoring mode** applies when Mike asks to create or change lessons, tests, or docs:
 - Follow `docs/lesson-recipe.md`. The `new-lesson` skill runs it, and `review-lesson` tests the

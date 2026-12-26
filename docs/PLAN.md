@@ -13,12 +13,13 @@ Java comes first, to prove the formula. Other languages reuse it once it works.
 `review-lesson` skill.
 
 ## Next
-1. **PR 3, the first lesson end to end:** `modern-java`, in two steps.
-   - The Gradle setup, CI, the worked example, and **one** exercise. Mike tries it.
-   - The other five exercises, `/review-lesson`, a full session, and fixes to the recipe.
-2. **PR 4, the path to streams:** `collections-refresher`, `lambdas`, and `streams-basics`, one at a
-   time, with the recipe corrected by what PR 3 taught us.
-3. **PR 5, the index:** a script that builds the lesson list from each lesson's header.
+1. **PR 3, a one-exercise trial:** the Gradle setup, CI, and `modern-java` with its worked example
+   and **one** exercise. It merges as `draft`, and Mike tries it on `practice`.
+2. **PR 4, the full first lesson:** fixes from the trial, the other five exercises, and
+   `/review-lesson`. Then a full session, and fixes to the recipe.
+3. **PR 5, the path to streams:** `collections-refresher`, `lambdas`, and `streams-basics`, one at a
+   time, with the recipe corrected by what PR 4 taught us.
+4. **PR 6, the index:** a script that builds the lesson list from each lesson's header.
 
 ## Later
 - A styled lesson page, once two lessons are `ready`. Styling a format that's still moving means
@@ -38,8 +39,11 @@ outline → Mike's OK → build → tests → `/review-lesson` → **Mike's sess
 - A feature starts only when the one before it is in use.
 
 ## Open questions
-- [ ] Are 6 exercises right for 30 to 45 minutes? Check after PR 3.
-- [ ] Do the Shapes give away too much or too little? Check after PR 3.
+- [ ] Are 6 exercises right for 30 to 45 minutes? Check after PR 4.
+- [ ] Do the Shapes give away too much or too little? In particular, is "types only" enough help on
+      exercises 5 and 6? Check after PR 4.
+- [ ] Should `collections-refresher` (four structures) and `streams-basics` (six operations) be
+      split? They look too big for one idea and 400 words. Decide when PR 5 is outlined.
 - [ ] Is `practice` pushed or kept on this machine? Default: pushed, so it's backed up and public.
 - [ ] After streams, which comes first: more Java basics or Spring testing?
 

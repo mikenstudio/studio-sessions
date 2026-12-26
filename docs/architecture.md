@@ -56,6 +56,8 @@ checked: 2026-12-26           # last checked against its sources
 ## My answers live on `practice` (decided 2026-12-26)
 - **Chosen: a long-lived `practice` branch** with my answers and `PROGRESS.md`. It takes new
   lessons with `git merge main` and never merges back, so `main` always has blank starters.
+- Every session happens there, including a one-exercise trial. If a changed starter conflicts in the
+  merge, keep your answers and add the new `TODO`s.
 - Ruled out: answers on `main`, which would spoil every lesson for the next person.
 
 ## Lesson notes live on `main` (decided 2026-12-26)

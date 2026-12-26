@@ -15,7 +15,8 @@ How every lesson is made, so effort goes into the topic and not the format. In C
 
 ## Steps
 1. **Choose.** Take a topic from the [curriculum](curriculum.md). Write one sentence: "After
-   this, I can ...". If it needs two verbs, consider two lessons.
+   this, I can ...". **One idea per lesson:** if the sentence needs two verbs, or the page can't
+   fit the word limit, split it.
 2. **Source.** Read two entries from [sources](sources.md), one of them official. Note each
    license.
 3. **Outline.** List the exercises, each with its one new thing, its Shape, and what it changes
@@ -26,8 +27,14 @@ How every lesson is made, so effort goes into the topic and not the format. In C
 7. **Try it.** Mike does the session and logs it in [lesson-notes.md](lesson-notes.md). His notes
    improve the lesson or this recipe.
 
-For the first lesson of a new kind, do steps 4 to 7 with the example and **one** exercise before
-writing the rest. A bad format then costs one exercise, not six.
+### The first lesson of a new kind
+Try the format on one exercise, so a bad format costs one and not six:
+1. Build the example and **one** exercise, with its part of the page.
+2. Run its tests against the solution and the starter, so a broken test never looks like your
+   mistake.
+3. Merge it to `main` as `draft`, then Mike tries it on `practice` and logs it.
+4. Fix what the trial showed and write the rest in a second PR. `/review-lesson` runs there, on the
+   full lesson.
 
 ## The worked example
 It shows the thinking, not only the code:
@@ -43,7 +50,8 @@ Six by default, each a method of 10 lines or fewer. Help fades as they go:
 - **1 and 2, warm-up:** change **one** thing from the example. Shape: types, flow, and a question.
 - **3 and 4, core:** change **two or more**. Shape: types and a question.
 - **5, trap:** the common mistake from the page, waiting to happen. Shape: types only.
-- **6, stretch:** combines this lesson with an earlier one. Optional. Shape: types only.
+- **6, stretch:** combines this lesson with an earlier one, or two parts of this lesson if nothing
+  comes before it. Optional. Shape: types only.
 
 **What counts as a change:** the data, the result type, or the steps. New names alone don't count.
 If renaming variables in the example solves exercise 3 or later, it's too close.
@@ -54,8 +62,11 @@ A Shape tells you what kind of answer is expected, without giving it away:
 - **Flow:** the steps in plain words.
 - **Question:** the one decision to think through.
 
-It never names the method, keyword, or syntax to use. It goes in the starter's comment, where you
-look while coding, and isn't repeated on the page.
+**Types only is meant to be bare.** The method's signature already shows the types, so exercises 5
+and 6 rely on the comment's description and example. The page's hint is there if you're stuck.
+
+A Shape never names the method, keyword, or syntax to use. It goes in the starter's comment, where
+you look while coding, and isn't repeated on the page.
 
 ## The starter
 - It compiles, and every `TODO` fails its tests with a clear "not done yet" error.
@@ -77,7 +88,8 @@ look while coding, and isn't repeated on the page.
 - Short paragraphs, and code lines of 80 characters or fewer, so nothing scrolls on a phone.
 
 ## Page template
-Copy this into `lesson.md`. One page: 400 words or fewer, without code or the header.
+Copy this into `lesson.md`. One page: 400 words or fewer, without code, hints, or the header.
+Every exercise gets a hint. The trap's hint doesn't say there's a trap.
 
 `````markdown
 ---
@@ -152,6 +164,10 @@ String moodFor(Genre genre) {
 (the chosen value isn't the answer yet).
 
 ```java
+enum TicketType { STANDARD, VIP }
+
+record Ticket(TicketType type, int seats) {}
+
 /**
  * TODO 3: Return the total price of a ticket order.
  * A STANDARD seat costs 20, and a VIP seat costs 50.
@@ -176,15 +192,15 @@ Everything above works for any language. A second language gets its own section 
   too.
 
 ## Ready checklist
-A lesson can merge as `draft` once everything but the last item is done. The last one makes it
-`ready`.
+A full lesson can merge as `draft` once everything but the last item is done. The last one makes it
+`ready`. A one-exercise trial can merge as `draft` without the last two.
 - [ ] All tests pass against the solution.
 - [ ] Every exercise fails against the starter.
 - [ ] The example was run, and the output shown is real.
 - [ ] Each claim about the language matches the official docs or a test.
 - [ ] Nothing is copied from a "Read and link only" source.
-- [ ] It names no idea that an earlier lesson in `needs` hasn't taught.
+- [ ] Every idea it uses is explained on the page or taught by a lesson in `needs`.
 - [ ] Every exercise has a Shape with the right amount of help, and follows the change rule.
 - [ ] The header is complete, and the id is new.
 - [ ] `/review-lesson` found no score of 1.
-- [ ] Mike did the session, and it's in the notes.
+- [ ] Mike did the full session, it's in the notes, and no score of 1 is left unfixed.

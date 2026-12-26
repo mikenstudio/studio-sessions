@@ -25,9 +25,10 @@ If the topic is blank, suggest three from `docs/curriculum.md` and stop.
    - The sources and their licenses
    - Anything from the lesson notes that changed this outline
 4. After `start`, write the solution and tests, the starter, and `lesson.md`, in that order. For
-   the first lesson of a new kind, write only the example and one exercise, then stop for Mike to
-   try it.
+   the first lesson of a new kind, write only the example and one exercise.
 5. Run the tests against the solution, then the starter. Go through the ready checklist, and
    report each item with its real result. Leave `status: draft`.
-6. Finish with the command that starts the session, and suggest `/review-lesson <lesson>`. Don't
-   print the solutions.
+6. Finish with the next step, and don't print the solutions:
+   - One-exercise trial: a PR to merge as `draft`, then the command that starts it on `practice`.
+     Write the other exercises only after Mike has tried it.
+   - Full lesson: `/review-lesson <lesson>`.

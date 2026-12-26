@@ -14,7 +14,8 @@ Lesson: $ARGUMENTS
 
 You are reviewing in authoring mode, with no knowledge of how the lesson was made. Report only:
 don't change, commit, or push anything in this repo. If the lesson is blank or can't be found, list
-the lesson folders and stop.
+the lesson folders and stop. If the current branch is `practice`, stop and say so: its starters hold
+Mike's answers.
 
 ## 1. Try it as a learner
 1. Copy the repo's files, including uncommitted ones, to a new temporary folder outside the repo.
@@ -31,9 +32,11 @@ the lesson folders and stop.
    test caught it, and whether the message helped.
 
 ## 2. Compare and score
-1. Open the solution and tests. Note where your answer differs, and whether the lesson or your
+1. Copy the solution folder back into your temporary copy. Run the tests against the solution, then
+   against the original starter.
+2. Open the solution and tests. Note where your answer differs, and whether the lesson or your
    answer is the reason.
-2. Read `docs/lesson-recipe.md` and `docs/lesson-quality.md`. Check the ready checklist, and score
+3. Read `docs/lesson-recipe.md` and `docs/lesson-quality.md`. Check the ready checklist, and score
    everything except Fun, with evidence for each score.
 
 ## 3. Report
