@@ -24,7 +24,9 @@ lesson fix it leads to.
 ## Changing the recipe
 1. Seen once: fix the lesson. Seen in two lessons: change the recipe in its own PR.
 2. Raise the recipe version if new lessons will look different.
-3. Older lessons keep their number and are updated only when we next work on them.
+3. After each batch, refresh the older lessons that fall behind: find them by the `recipe` number in
+   their header, rebuild what changed, and raise the number. A lesson that still works well can wait.
+4. A refresh keeps the lesson's `id`. If its starter changes, `practice` keeps Mike's old answers.
 
 ## Log
 No sessions yet.

@@ -13,7 +13,8 @@ One folder per lesson, with everything for it inside:
 ```text
 java/
   basics/
-    modern-java/
+    README.md            the section's guide: its lessons, in order
+    string-methods/
       lesson.md          the lesson, with its header
       src/main/java/     starters with TODOs
       src/test/java/     the tests
@@ -26,22 +27,39 @@ docs/
 - **No numbers in folder names.** The order is in the lesson's header, so a new lesson can go
   between two others without renaming anything.
 - **Each lesson is a small Gradle project,** so one lesson runs alone:
-  `.\gradlew.bat :basics:modern-java:test`. PR 3 tests this layout.
+  `.\gradlew.bat :basics:string-methods:test`. PR 4 tests this layout.
+
+## The route a learner takes (decided 2026-12-26)
+Each stop answers one question and points to the next:
+1. Open the `studio-sessions` folder in IntelliJ, as one Gradle project.
+2. **Root `README.md`:** how do I set up and run a test?
+3. **Section `README.md`:** which lesson do I do?
+4. **`lesson.md`:** what's the idea, and which file do I edit?
+5. **The starter:** one Java file, with a `TODO` comment for each exercise.
+6. **The tests:** click the green arrow, or run the command. A failure names the `TODO` or points at
+   the cause.
+
+- **Chosen: a page plus a Java file.** The page can have a diagram, hidden hints, and a cheat sheet.
+  The Java file has only what you need while typing.
+- Ruled out: the whole lesson in Java comments, which are hard to read at length and can't hide a
+  hint.
+- **The section's outline is its `README.md`,** so the guide and the list can't disagree. It's kept
+  by hand until the index script can build the finished part from the lesson headers.
 
 ## The lesson header (decided 2026-12-26)
 Each `lesson.md` starts with these fields. The index, search, and website can all be built from
-them, so no list is kept by hand.
+them.
 
 ```yaml
-id: java-basics-modern-java   # never changes; saved progress will point to it
-title: "Modern Java: records, enums, and switch"
+id: java-basics-string-methods # never changes; saved progress will point to it
+title: "Strings: find and cut text"
 language: java
 section: basics
 order: 10                     # steps of 10 leave room between lessons
 level: warm-up                # warm-up, core, or stretch
-minutes: 35
+minutes: 30
 needs: []                     # ids of lessons to do first
-tags: [records, enums, switch]
+tags: [strings, text]
 status: draft                 # draft or ready
 recipe: 1                     # the recipe version it was written with
 checked: 2026-12-26           # last checked against its sources

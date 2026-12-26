@@ -2,44 +2,33 @@
 
 Last reviewed: 2026-12-26
 
-A menu, not a schedule: skip anything you know. **Now** marks the first four lessons. The rest
-are candidates, and each gets its sources checked when it's written.
+A menu, not a schedule: skip anything you know. [PLAN.md](PLAN.md) says what's being built. Each
+lesson gets its sources checked when it's written.
 
-Jump to: [First path](#first-path-warm-up-to-streams) · [Java basics](#java-basics) ·
+Jump to: [Java basics](#java-basics) · [Path to streams](#path-to-streams) ·
 [Collections](#java-collections) · [Streams](#java-streams) ·
 [Spring](#spring-and-testing) · [SQL](#sql-and-transactions) · [TypeScript](#typescript) ·
 [RxJS](#rxjs-and-angular) · [Concurrency](#java-concurrency) · [More](#more-candidates)
 
-## First path: warm up to streams
-1. **Now:** `modern-java`: records, enums, and `switch` expressions. After this, you can use a
-   record and an enum to drive a `switch`.
-2. **Now:** `collections-refresher`: arrays, `List`, `Set`, and `Map`: which to pick, how to loop,
+## Java basics
+The outline is in [java/basics](../java/basics/README.md), the folder you open to do the lessons.
+Its order was checked against [dev.java](https://dev.java/learn/) and
+[MOOC.fi](https://java-programming.mooc.fi/).
+
+## Path to streams
+1. `modern-java`: records, enums, and `switch` expressions. After this, you can use a record
+   and an enum to drive a `switch`.
+2. `collections-refresher`: arrays, `List`, `Set`, and `Map`: which to pick, how to loop,
    and what can't be changed.
-3. **Now:** `lambdas`: functional interfaces, method references, and sorting with `Comparator`.
+3. `lambdas`: functional interfaces, method references, and sorting with `Comparator`.
    Every stream method takes one of these.
-4. **Now:** `streams-basics`: filter, map, sort, reduce, group, and `flatMap`.
+4. `streams-basics`: filter, map, sort, reduce, group, and `flatMap`.
 
 All four are set in one small music venue, with songs, artists, and tickets, so only the Java is
 new. Each lesson defines just the types it needs and still runs alone.
 
-`modern-java` was narrowed on 2026-12-26: it's the model for later lessons, so it has to follow the
-recipe's "one idea" rule. Strings, text blocks, `var`, and imports are in Java basics below.
-
-## Java basics
-What warm-up 1 leaves out, and more depth on what it covers. Pick by need.
-- **Values:** primitives and wrappers, number traps (integer division, overflow, and
-  `BigDecimal`), casting, `==` or `equals`
-- **Text:** common `String` methods, `StringBuilder`, text blocks, formatting, regex basics
-- **Flow:** `if`, loops, `switch` expressions, early return
-- **Methods:** parameters, overloading, varargs, passing by value
-- **Objects:** classes, constructors, `static`, access, `equals` and `hashCode`, `toString`
-- **Types:** interfaces, inheritance or composition, enums, records, sealed types
-- **Modern syntax:** `var`, pattern matching, record patterns, module imports, and compact source
-  files (both final in Java 25)
-- **Safety:** `null`, `Optional`, exceptions, try-with-resources
-- **Generics:** generic methods, bounds, wildcards
-- **Everyday library:** `java.time`, `Math`, `Objects`, `Files`, and `Path`
-- **Tools:** reading a stack trace, the IntelliJ debugger, JShell, writing a JUnit test
+`modern-java` was narrowed on 2026-12-26 to follow the recipe's "one idea" rule. It's also in Java
+basics, where strings and the rest of its old topics are.
 
 ## Java collections
 - Arrays and the `Arrays` class
