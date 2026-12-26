@@ -92,6 +92,8 @@ checked: 2026-12-26           # last checked against its sources
 - **Chosen: squash and merge,** the same as miken-studio. The PR's title and first paragraph become
   the commit, so `git log` on `main` says what changed and why.
 - Ruled out: merge commits, whose first line is only "Merge pull request #1 from ...".
+- **Repo settings:** squash is the only merge button, it fills in the PR's title and description, and
+  the branch is deleted on GitHub after merging.
 - The cost: git doesn't see the branch as merged, so delete your local copy with `git branch -D`.
 - The format is in [CLAUDE.md](../CLAUDE.md#how-to-work-with-mike).
 

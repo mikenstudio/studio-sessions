@@ -15,6 +15,9 @@ Java comes first, to prove the formula. Other languages reuse it once it works.
 ## Next
 1. **PR 3, a one-exercise trial:** the Gradle setup, CI, and `modern-java` with its worked example
    and **one** exercise. It merges as `draft`, and Mike tries it on `practice`.
+   - **Add Dependabot here,** with the first dependencies: turn on alerts and security updates, and
+     copy the `dependency-graph.yml` idea from miken-studio so alerts cover what Gradle resolves.
+     Monthly version updates can wait until there's enough to update.
 2. **PR 4, the full first lesson:** fixes from the trial, the other five exercises, and
    `/review-lesson`. Then a full session, and fixes to the recipe.
 3. **PR 5, the path to streams:** `collections-refresher`, `lambdas`, and `streams-basics`, one at a
