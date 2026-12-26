@@ -29,6 +29,14 @@ If the mode isn't clear, ask.
 - Ask before adding dependencies, languages, or features that aren't in the plan.
 - Work on a branch and open a PR. Name branches `type/short-name`: `feat`, `fix`, `docs`,
   `chore`, `ci`, or `lesson`.
+- PRs are squash-merged, so the PR becomes the commit on `main`. Follow
+  `.github/pull_request_template.md`:
+  - **Title:** starts with a verb ("Add", "Fix"), 60 characters or fewer, no period. It's the
+    commit's first line.
+  - **First paragraph:** what changed and why, in one to three plain-text sentences, with no heading
+    above it. It's the commit body, ready to copy.
+  - **Below the `---` line:** details for review only.
+  - Update both when later commits change what the PR does.
 
 ## Rules for content
 - Write in our own words. Check a source's license in `docs/sources.md` before reusing

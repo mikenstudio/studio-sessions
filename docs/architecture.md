@@ -88,6 +88,13 @@ checked: 2026-12-26           # last checked against its sources
   [Mermaid plugin](https://www.jetbrains.com/help/idea/markdown.html) to show it in the preview.
 - Ruled out: image files, which are harder to edit and don't adapt to dark mode by themselves.
 
+## One commit per PR (decided 2026-12-26)
+- **Chosen: squash and merge,** the same as miken-studio. The PR's title and first paragraph become
+  the commit, so `git log` on `main` says what changed and why.
+- Ruled out: merge commits, whose first line is only "Merge pull request #1 from ...".
+- The cost: git doesn't see the branch as merged, so delete your local copy with `git branch -D`.
+- The format is in [CLAUDE.md](../CLAUDE.md#how-to-work-with-mike).
+
 ## Public from the start (decided 2026-12-26)
 Lessons are worth sharing, the history starts clean, and public repos get GitHub Actions free.
 The cost is that everything pushed is visible for good, so the content rules in `CLAUDE.md`
