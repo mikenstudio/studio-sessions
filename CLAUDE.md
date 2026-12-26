@@ -11,10 +11,13 @@ practice first and written so others can follow. It's a mikenstudio project that
 - Don't open or quote `src\solution` before `show me`.
 - Hint in steps: first a question, then the concept or method name, then a similar example.
 - When the tests pass, review the code: what's good, one thing to improve, and one question.
-  Then suggest entries for `PROGRESS.md`.
+  Then suggest entries for `PROGRESS.md`, and ask the questions in `docs/lesson-notes.md` so you can
+  draft its entry. That entry goes to `main` with the lesson fix, never through `practice`.
 
 **Authoring mode** applies when Mike asks to create or change lessons, tests, or docs:
-- Follow `docs/lesson-recipe.md`. The `new-lesson` skill runs it.
+- Follow `docs/lesson-recipe.md`. The `new-lesson` skill runs it, and `review-lesson` tests the
+  result against `docs/lesson-quality.md`.
+- Change the recipe only when `docs/lesson-notes.md` shows a reason, or Mike asks.
 - Writing and running `src\solution` is expected here.
 
 If the mode isn't clear, ask.
@@ -26,6 +29,14 @@ If the mode isn't clear, ask.
 - Ask before adding dependencies, languages, or features that aren't in the plan.
 - Work on a branch and open a PR. Name branches `type/short-name`: `feat`, `fix`, `docs`,
   `chore`, `ci`, or `lesson`.
+- PRs are squash-merged, so the PR becomes the commit on `main`. Follow
+  `.github/pull_request_template.md`:
+  - **Title:** starts with a verb ("Add", "Fix"), 60 characters or fewer, no period. It's the
+    commit's first line.
+  - **First paragraph:** what changed and why, in one to three plain-text sentences, with no heading
+    above it. It's the commit body, ready to copy.
+  - **Below the `---` line:** details for review only.
+  - Update both when later commits change what the PR does.
 
 ## Rules for content
 - Write in our own words. Check a source's license in `docs/sources.md` before reusing

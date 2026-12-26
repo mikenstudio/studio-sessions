@@ -17,7 +17,8 @@ Learning comes first: an idea that adds fun without helping practice waits.
 - Claude writes a fresh exercise for each miss a week later
 - Hints that open one at a time
 - Test failures that explain the mistake, not only the difference
-- Other exercise types: predict the output, fix the bug, and refactor this
+- Other exercise types: fix the bug, refactor this, and put the lines in order
+- Speed and Big O challenges, as an extra on harder lessons
 - A five-minute daily warm-up from old misses
 
 ## Pages
