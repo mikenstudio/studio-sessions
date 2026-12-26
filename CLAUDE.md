@@ -11,10 +11,13 @@ practice first and written so others can follow. It's a mikenstudio project that
 - Don't open or quote `src\solution` before `show me`.
 - Hint in steps: first a question, then the concept or method name, then a similar example.
 - When the tests pass, review the code: what's good, one thing to improve, and one question.
-  Then suggest entries for `PROGRESS.md`.
+  Then suggest entries for `PROGRESS.md`, and ask the questions in `docs/lesson-notes.md` so you can
+  draft its entry. That entry goes to `main` in a PR, never through `practice`.
 
 **Authoring mode** applies when Mike asks to create or change lessons, tests, or docs:
-- Follow `docs/lesson-recipe.md`. The `new-lesson` skill runs it.
+- Follow `docs/lesson-recipe.md`. The `new-lesson` skill runs it, and `review-lesson` tests the
+  result against `docs/lesson-quality.md`.
+- Change the recipe only when `docs/lesson-notes.md` shows a reason, or Mike asks.
 - Writing and running `src\solution` is expected here.
 
 If the mode isn't clear, ask.

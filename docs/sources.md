@@ -60,6 +60,20 @@ No license to reuse the text, or none confirmed.
   later ([review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5780548/)).
 - Worked examples help with new or complex skills, so each lesson shows one before asking
   ([same review](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5780548/)).
+- Naming the steps in an example helps, with a limit. In a semester-long course with 265 students,
+  it improved quizzes taken within a week, but not exam scores on average. Fewer students dropped
+  or failed ([study](https://par.nsf.gov/servlets/purl/10171482)). So our examples list their
+  steps, and coming back a week later still matters.
+- Removing help a little at a time has worked in math, engineering, and psychology. The paper that
+  [suggests it for programming](https://doi.org/10.1145/1288580.1288594) is theory, so our fading
+  Shapes are an experiment.
+- Predicting what code prints before running it comes from PRIMM. In a study of 493 students, the
+  PRIMM group beat the control group
+  ([summary](https://www.raspberrypi.org/blog/primm-talk-in-programming-lessons-research-seminar/)).
+  It tested the whole method, not prediction alone.
+- Exercism's [guide for authors](https://github.com/exercism/docs/blob/main/building/tracks/concept-exercises.md)
+  keeps the instructions' examples out of the tests and never spells out the answer in a hint. We
+  follow both ideas in our own way.
 - Research on programming itself is thinner, so our own session notes count too.
 
 ## Adding a source

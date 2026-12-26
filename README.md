@@ -6,8 +6,9 @@ and come back a week later to the parts you missed.
 **Status:** planning. The first lessons are three Java warm-ups that lead into streams.
 
 ## How a session works
-1. **Read** the lesson: one idea, one example, and one common mistake.
-2. **Code** the `TODO`s, easy to hard, until the tests pass.
+1. **Read** the lesson: one idea, one example that shows the thinking, and one common mistake.
+2. **Code** the `TODO`s until the tests pass. Each one describes the shape of the answer, with less
+   help as you go.
 3. **Review** your answer, then write down what you missed.
 4. **Return** a week later and redo only the misses.
 
@@ -17,6 +18,8 @@ A session takes 30 to 45 minutes.
 - [Curriculum](docs/curriculum.md): every lesson, planned and finished
 - [Plan](docs/PLAN.md): what's being built now and next
 - [Lesson recipe](docs/lesson-recipe.md): how a lesson is made
+- [Lesson quality](docs/lesson-quality.md): what makes a lesson good
+- [Lesson notes](docs/lesson-notes.md): how each lesson went in a real session
 - [Sources](docs/sources.md): where the material comes from, and how it may be used
 - [Architecture](docs/architecture.md): decisions and why
 - [Ideas](docs/ideas.md): everything else we might build

@@ -11,18 +11,22 @@ Jump to: [First path](#first-path-warm-up-to-streams) · [Java basics](#java-bas
 [RxJS](#rxjs-and-angular) · [Concurrency](#java-concurrency) · [More](#more-candidates)
 
 ## First path: warm up to streams
-1. **Now:** `modern-java`: types, strings, `var`, text blocks, records, enums, and `switch`
-   expressions, plus the imports and methods you'll use most.
+1. **Now:** `modern-java`: records, enums, and `switch` expressions. After this, you can use a
+   record and an enum to drive a `switch`.
 2. **Now:** `collections-refresher`: arrays, `List`, `Set`, and `Map`: which to pick, how to loop,
    and what can't be changed.
 3. **Now:** `lambdas`: functional interfaces, method references, and sorting with `Comparator`.
    Every stream method takes one of these.
 4. **Now:** `streams-basics`: filter, map, sort, reduce, group, and `flatMap`.
 
-All four use one small set of data, such as songs and artists, so only the Java is new.
+All four are set in one small music venue, with songs, artists, and tickets, so only the Java is
+new. Each lesson defines just the types it needs and still runs alone.
+
+`modern-java` was narrowed on 2026-12-26: it's the model for later lessons, so it has to follow the
+recipe's "one idea" rule. Strings, text blocks, `var`, and imports are in Java basics below.
 
 ## Java basics
-The deep version of warm-up 1. Pick by need.
+What warm-up 1 leaves out, and more depth on what it covers. Pick by need.
 - **Values:** primitives and wrappers, number traps (integer division, overflow, and
   `BigDecimal`), casting, `==` or `equals`
 - **Text:** common `String` methods, `StringBuilder`, text blocks, formatting, regex basics

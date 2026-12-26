@@ -26,7 +26,7 @@ docs/
 - **No numbers in folder names.** The order is in the lesson's header, so a new lesson can go
   between two others without renaming anything.
 - **Each lesson is a small Gradle project,** so one lesson runs alone:
-  `.\gradlew.bat :basics:modern-java:test`. PR 2 tests this layout.
+  `.\gradlew.bat :basics:modern-java:test`. PR 3 tests this layout.
 
 ## The lesson header (decided 2026-12-26)
 Each `lesson.md` starts with these fields. The index, search, and website can all be built from
@@ -34,15 +34,16 @@ them, so no list is kept by hand.
 
 ```yaml
 id: java-basics-modern-java   # never changes; saved progress will point to it
-title: Modern Java refresher
+title: "Modern Java: records, enums, and switch"
 language: java
 section: basics
 order: 10                     # steps of 10 leave room between lessons
 level: warm-up                # warm-up, core, or stretch
 minutes: 35
 needs: []                     # ids of lessons to do first
-tags: [records, switch, strings]
+tags: [records, enums, switch]
 status: draft                 # draft or ready
+recipe: 1                     # the recipe version it was written with
 checked: 2026-12-26           # last checked against its sources
 ```
 
@@ -56,6 +57,34 @@ checked: 2026-12-26           # last checked against its sources
 - **Chosen: a long-lived `practice` branch** with my answers and `PROGRESS.md`. It takes new
   lessons with `git merge main` and never merges back, so `main` always has blank starters.
 - Ruled out: answers on `main`, which would spoil every lesson for the next person.
+
+## Lesson notes live on `main` (decided 2026-12-26)
+- **Chosen: [lesson-notes.md](lesson-notes.md) on `main`.** `practice` never merges back, so
+  feedback kept there would never reach the recipe.
+- Ruled out: GitHub issues. They're good for tracking many people's reports, but Claude and Mike
+  would have to leave the repo to see a pattern. Look again if other people start using the lessons.
+
+## A lesson shows its thinking, and help fades (decided 2026-12-26)
+- **Chosen: labeled steps in the example, then a Shape on each exercise** that shrinks from types,
+  flow, and a question to types only. You always know what kind of answer is expected.
+- Borrowed: "predict the output" from PRIMM, a method that has learners read code before they write
+  it. The full method has five stages, too many for one short page.
+- Ruled out: the same help on every exercise, which would do the thinking for you by exercise 6;
+  and all help hidden behind hints, which leaves you guessing what's being asked.
+- The Shape is in the starter's comment only. A second copy on the page would drift.
+
+## A fresh Claude reviews each lesson (decided 2026-12-26)
+- **Chosen: the `review-lesson` skill, run with `context: fork`,** so the reviewer can't see the
+  conversation that wrote the lesson. It tries the exercises before it opens the solution.
+- Ruled out: the author checking its own work, since it already knows what the page meant to say.
+- The limit: it can't judge fun or what confuses a learner. Mike's session decides that.
+
+## Diagrams are Mermaid (decided 2026-12-26)
+- **Chosen: Mermaid in `lesson.md`.** It's text, so changes show in a diff, and
+  [GitHub draws it](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
+- The cost: IntelliJ needs its
+  [Mermaid plugin](https://www.jetbrains.com/help/idea/markdown.html) to show it in the preview.
+- Ruled out: image files, which are harder to edit and don't adapt to dark mode by themselves.
 
 ## Public from the start (decided 2026-12-26)
 Lessons are worth sharing, the history starts clean, and public repos get GitHub Actions free.
