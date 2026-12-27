@@ -43,3 +43,34 @@ jobs:
 
       - name: Starters are still blank
         run: ./gradlew checkStarter --continue
+
+  # Runs beside the Java job, so neither waits for the other.
+  gdscript:
+    name: GDScript lessons
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GODOT_VERSION: 4.8-stable
+      # From the release page. Change it with the version, or the download is rejected.
+      GODOT_SHA256: df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893
+    steps:
+      - uses: actions/checkout@v7
+
+      # test.ps1 finds Godot through GODOT, the same as on your own computer.
+      - name: Install Godot
+        run: |
+          name="Godot_v${GODOT_VERSION}_linux.x86_64"
+          cd "$RUNNER_TEMP"
+          curl --fail --silent --show-error --location --retry 3 --output godot.zip \
+            "https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}/${name}.zip"
+          echo "${GODOT_SHA256}  godot.zip" | sha256sum --check
+          unzip -q godot.zip
+          echo "GODOT=$RUNNER_TEMP/$name" >> "$GITHUB_ENV"
+
+      - name: Solutions pass every test
+        shell: pwsh
+        run: ./gdscript/test.ps1 -Solution
+
+      - name: Starters are still blank
+        shell: pwsh
+        run: ./gdscript/test.ps1 -CheckStarter
