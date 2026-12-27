@@ -2,3 +2,5 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 *.jar binary
+# Collapsed in GitHub diffs, so a PR doesn't spoil the answers.
+**/src/solution/** linguist-generated

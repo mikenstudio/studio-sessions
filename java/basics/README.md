@@ -4,8 +4,8 @@ Last reviewed: 2026-12-26
 
 Short refreshers on the Java you use every day. Start at the top, or jump to what you've forgotten.
 
-**Status:** no lesson is built yet. `string-methods` is first. A lesson's name becomes a link when
-you can open it. Everything else here is a plan, and may change when the lesson is written.
+**Status:** `string-methods` is a draft with one exercise. A lesson's name becomes a link when you
+can open it. Everything else here is a plan, and may change when the lesson is written.
 
 ## How to use this folder
 1. Pick a lesson below and open its folder.
@@ -26,7 +26,7 @@ Jump to: [Values and text](#1-values-and-text) · [Flow and methods](#2-flow-and
 
 ## 1. Values and text
 
-⭐ **`string-methods`** (warm-up)
+⭐ **[`string-methods`](string-methods/lesson.md)** (warm-up)
 - **After this, I can** pull the part I need out of a piece of text.
 - **Covers:** `length`, `charAt`, `indexOf`, and `substring`
 - **Common mistake:** forgetting that `indexOf` returns -1 when there's no match

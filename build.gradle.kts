@@ -41,4 +41,33 @@ subprojects {
             showStackTraces = false
         }
     }
+
+    // CI runs this so an answer can't reach main by accident: every starter test has to fail.
+    val testSources = the<SourceSetContainer>()["test"]
+    tasks.register<Test>("checkStarter") {
+        group = "verification"
+        description = "Fails if any test passes against the starter."
+        testClassesDirs = testSources.output.classesDirs
+        classpath = testSources.runtimeClasspath
+        // The failures are expected, so they don't stop the build or fill the log.
+        ignoreFailures = true
+        testLogging { setEvents(emptyList<String>()) }
+
+        val passed = mutableListOf<String>()
+        addTestListener(object : TestListener {
+            override fun beforeSuite(suite: TestDescriptor) = Unit
+            override fun afterSuite(suite: TestDescriptor, result: TestResult) = Unit
+            override fun beforeTest(test: TestDescriptor) = Unit
+            override fun afterTest(test: TestDescriptor, result: TestResult) {
+                if (result.resultType == TestResult.ResultType.SUCCESS) {
+                    passed += "${test.className}.${test.name}"
+                }
+            }
+        })
+        doLast {
+            if (passed.isNotEmpty()) {
+                throw GradleException("These tests pass before the exercise is done: $passed")
+            }
+        }
+    }
 }

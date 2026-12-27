@@ -15,6 +15,24 @@ strings.
 
 A session takes 30 to 45 minutes.
 
+## Getting started
+You need **JDK 25** (check with `java -version`) and IntelliJ IDEA. Gradle comes with the project.
+1. Clone the repo, then choose **File > Open** in IntelliJ and pick the `studio-sessions` folder.
+2. Wait for the Gradle import to finish. If it asks for a JDK, choose 25.
+3. Open [java/basics/README.md](java/basics/README.md) and pick a lesson.
+4. Read its `lesson.md`, then edit the file in `src/main/java`.
+5. Open the file in `src/test/java` and click the green arrow beside the class or one test.
+
+Or use the terminal, from the main folder:
+
+```powershell
+.\gradlew.bat :basics:string-methods:test                       # one lesson
+.\gradlew.bat :basics:string-methods:test --tests '*Artist*'    # one exercise
+```
+
+**A new lesson starts out failing.** Each failure names the `TODO` it belongs to. The answers are in
+`src/solution`, so try the hints first.
+
 ## Find your way around
 - Java lessons, in order: [basics](java/basics/README.md),
   [collections](java/collections/README.md), and [streams](java/streams/README.md)
