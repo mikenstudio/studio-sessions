@@ -13,7 +13,7 @@ $godot = $env:GODOT
 if (-not $godot) {
     $godot = (Get-Command godot -ErrorAction SilentlyContinue).Source
 }
-if (-not $godot -or -not (Test-Path $godot)) {
+if (-not $godot -or -not (Test-Path $godot -PathType Leaf)) {
     Write-Host 'Godot not found. Set GODOT to the full path of its console .exe. See README.md.'
     exit 1
 }
@@ -25,7 +25,14 @@ if ($CheckStarter) { $options += '--check-starter' }
 
 # The runner prints each error in a short form, so Godot's longer copy goes to a file.
 $log = New-TemporaryFile
-& $godot --headless --no-header --path $PSScriptRoot --script res://tools/run_tests.gd -- @options 2> $log
+# Assume failure until Godot reports a result, in case it can't start.
+$global:LASTEXITCODE = 1
+try {
+    # Out-Host makes PowerShell wait, even for the Godot .exe without _console in its name.
+    & $godot --headless --no-header --path $PSScriptRoot --script res://tools/run_tests.gd -- @options 2> $log | Out-Host
+} catch {
+    Write-Host "Could not start Godot: $_"
+}
 $result = $LASTEXITCODE
 
 # 0 is passed and 3 is failed. Anything else means the runner broke, so show the whole log.
