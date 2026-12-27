@@ -126,7 +126,10 @@ What does it print? Decide before you look.
 <Up to 8 methods or imports, one line each.>
 
 ## Your turn
-Open `<file>` and run `<command>`. Each `TODO` describes the shape of the answer.
+Open [<file>](<path>). In IntelliJ, pick **<lesson>** beside the Run button once, then press
+`Shift+F10` from any file. The tests are in [<test file>](<path>).
+
+Or use the terminal: `<command>`. Each `TODO` describes the shape of the answer.
 1. <Exercise name>: <one line>
 
 <details><summary>Hint for 1</summary>
@@ -186,16 +189,24 @@ static int total(Ticket ticket) {
 
 ## Java details
 Everything above works for any language. A second language gets its own section like this one.
-- An unfinished method throws `UnsupportedOperationException`, and its message names the `TODO`.
+- An unfinished method throws `UnsupportedOperationException`, and its message starts with its
+  `TODO`, such as `TODO 3: total`. `checkStarter` looks for that.
 - Tests use JUnit, one test class per lesson, with a `@Nested` group for each exercise.
+- The Run button comes from `.run/<lesson>.run.xml`. Copy one from another lesson, and change its
+  name and its task.
+- The comment above the starter's class gives the two shortcuts: `Shift+F10` to run the tests, and
+  `Ctrl+Shift+T` to see them.
+- In the section's `README.md`, link the lesson's name, and add its **Open** line: the lesson, the
+  exercises, and the tests.
 - Folders are in [architecture.md](architecture.md#folders-decided-2026-12-26). Versions are there
   too.
 
 ## Ready checklist
 A full lesson can merge as `draft` once everything but the last item is done. The last one makes it
 `ready`. A one-exercise trial can merge as `draft` without the last two.
-- [ ] All tests pass against the solution.
-- [ ] Every exercise fails against the starter.
+- [ ] All tests pass against the solution. In Java: `.\gradlew.bat test -Psolution`
+- [ ] Every test fails against the starter. In Java: `.\gradlew.bat checkStarter`
+- [ ] The section's `README.md` links to it, and its Run button works.
 - [ ] The example was run, and the output shown is real.
 - [ ] Each claim about the language matches the official docs or a test.
 - [ ] Nothing is copied from a "Read and link only" source.
