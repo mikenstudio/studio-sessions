@@ -1,6 +1,6 @@
 # Plan
 
-Last reviewed: 2026-12-26
+Last reviewed: 2026-12-27
 
 ## Goal
 A practice system I use every week, where adding a good lesson is quick because the recipe does
@@ -9,17 +9,14 @@ the heavy lifting. It's for me first, and written so it can be shared.
 Java and GDScript share one recipe. Java has the full map, and GDScript starts small.
 
 ## Now
-**The GDScript trial:** a `gdscript` folder that opens by itself in Rider, a small test runner, and
-`variables` with **one** exercise. It merges as `draft`, and Mike tries it on `practice`.
+**The GDScript trial:** `variables` is on `main` as `draft` with **one** exercise. Next, Mike makes a
+new `practice` branch from `main` and tries it there.
 - **Why now** (decided 2026-12-26): Mike chose to start it early, and a second language shows
   which parts of the recipe only fit Java. This replaces waiting for the Java main path.
 - **What to judge:** opening the folder in Rider, the Run button, and whether the page works for
   someone new to GDScript.
-- **CI for GDScript** is its own PR. Until then, run `.\test.ps1 -Solution` and
-  `.\test.ps1 -CheckStarter` before merging.
 
-**Paused: the `string-methods` trial.** The lesson is on `main` as `draft` with one exercise. The old
-`practice` branch was deleted on 2026-12-26; make a new one from `main` for the next session.
+**Paused: the `string-methods` trial.** The lesson is on `main` as `draft` with one exercise.
 
 **Dependabot,** during the trials: alerts, security updates, and the `dependency-graph.yml` idea
 from miken-studio, so alerts cover what Gradle resolves. It's separate because that workflow needs
@@ -63,6 +60,10 @@ outline → Mike's OK → build → tests → `/review-lesson` → **Mike's sess
       first refresh.
 
 ## Done
+- **PR 6, CI for GDScript** (2026-12-27): the solution and starter checks run on every PR that
+  changes more than docs, the same as Java.
+- **PR 5, the GDScript setup** (2026-12-26): a `gdscript` folder that opens by itself in Rider, a
+  small test runner, and `variables` with one exercise.
 - **PR 4, the Gradle setup** (2026-12-26): "Getting started" in the README, CI, and `string-methods`
   with one exercise. The layout, links, and Run button worked in IntelliJ.
 - **PR 3, the Java map** (2026-12-26): every lesson in [basics](../java/basics/README.md),
