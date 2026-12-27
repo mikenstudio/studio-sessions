@@ -10,5 +10,10 @@ indent_size = 2
 [*.{java,kts}]
 indent_size = 4
 
+# Godot's style guide uses tabs.
+[*.gd]
+indent_style = tab
+indent_size = 4
+
 [*.{bat,cmd}]
 end_of_line = crlf

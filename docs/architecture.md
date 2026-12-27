@@ -21,6 +21,7 @@ java/
       src/solution/java/ the reference solution
   collections/
   streams/
+gdscript/                a Godot project of its own; see below
 docs/
 ```
 
@@ -29,7 +30,31 @@ docs/
 - **Each lesson is a small Gradle project,** so one lesson runs alone:
   `.\gradlew.bat :basics:string-methods:test`. Gradle finds any folder with a `lesson.md`.
 
+## Each language is its own folder (decided 2026-12-26)
+```text
+gdscript/
+  project.godot          one Godot project for every GDScript lesson
+  README.md              setup and how to run, so the folder works by itself
+  test.ps1               finds Godot and starts the tests
+  tools/run_tests.gd     our test runner
+  .run/                  Rider's Run buttons
+  basics/variables/
+    lesson.md  exercises.gd  tests.gd  solution/exercises.gd
+```
+
+- **Chosen: open `gdscript` alone in Rider, and the repo's main folder in IntelliJ for Java.** Each
+  editor sees only what it can run. Gradle looks for lessons in `java` only.
+- **Shared, once:** the recipe, quality guide, notes, sources, skills, and lesson header.
+- **Not shared:** setup, tests, and Run buttons, since each language has its own tools.
+- Ruled out: moving Gradle into `java`. It would be tidier, but it breaks a setup that works.
+- **Chosen: a small test runner of our own.** It needs no add-on, and it treats any Godot error as a
+  failure, because Godot keeps going after one. Ruled out for now: GUT and gdUnit4, which do far more
+  than these lessons need. Look again if the runner keeps growing.
+- **`GODOT` holds the path to Godot,** because its download has no fixed place.
+- **Godot 4.8,** the standard version, without .NET.
+
 ## The route a learner takes (decided 2026-12-26)
+This is the Java route. GDScript's is the same, but starts at [its README](../gdscript/README.md).
 Each stop answers one question and points to the next:
 1. Open the `studio-sessions` folder in IntelliJ, as one Gradle project.
 2. **Root `README.md`:** how do I set up and run a test?

@@ -6,20 +6,22 @@ Last reviewed: 2026-12-26
 A practice system I use every week, where adding a good lesson is quick because the recipe does
 the heavy lifting. It's for me first, and written so it can be shared.
 
-Java comes first, to prove the formula. Other languages reuse it once it works.
+Java and GDScript share one recipe. Java has the full map, and GDScript starts small.
 
 ## Now
-**PR 4, a one-exercise trial:** the Gradle setup, "Getting started" in the README, CI, and
-`string-methods` with its worked example and **one** exercise. It merges as `draft`, and Mike tries
-it on `practice`.
-- **So far:** the layout, links, and Run button worked in IntelliJ.
-- **Why `string-methods`:** it needs no other lesson, so the trial tests the layout and nothing else.
-- **CI checks both ways:** the solution passes every test, and every starter test stops at its
-  `TODO`. The second check catches an answer that reaches `main` by accident.
-- **What it can judge:** the layout, the page, and the failure messages. One warm-up can't show
-  whether the help fades well.
+**The GDScript trial:** a `gdscript` folder that opens by itself in Rider, a small test runner, and
+`variables` with **one** exercise. It merges as `draft`, and Mike tries it on `practice`.
+- **Why now** (decided 2026-12-26): Mike chose to start it early, and a second language shows
+  which parts of the recipe only fit Java. This replaces waiting for the Java main path.
+- **What to judge:** opening the folder in Rider, the Run button, and whether the page works for
+  someone new to GDScript.
+- **CI for GDScript** is its own PR. Until then, run `.\test.ps1 -Solution` and
+  `.\test.ps1 -CheckStarter` before merging.
 
-**PR 5, Dependabot,** during the trial: alerts, security updates, and the `dependency-graph.yml` idea
+**Paused: the `string-methods` trial.** The lesson is on `main` as `draft` with one exercise. The old
+`practice` branch was deleted on 2026-12-26; make a new one from `main` for the next session.
+
+**Dependabot,** during the trials: alerts, security updates, and the `dependency-graph.yml` idea
 from miken-studio, so alerts cover what Gradle resolves. It's separate because that workflow needs
 write access. Monthly version updates can wait until there's enough to update.
 
@@ -30,13 +32,14 @@ write access. Monthly version updates can wait until there's enough to update.
      `/review-lesson` checks the solutions. The `new-lesson` skill changes to match.
 2. **Batch 2:** the rest of section 1, values and text, except `string-building`, which comes after
    `loops`.
-3. **The index:** a script that builds the lesson list from each lesson's header.
+3. **GDScript basics:** the rest of `variables`, then `functions` and `conditions`, after its trial.
+4. **The index:** a script that builds the lesson list from each lesson's header.
 
 ## Later
 - The rest of the [Java map](curriculum.md#java): the main path first, then what I miss in practice.
 - A styled lesson page, once two lessons are `ready`. Styling a format that's still moving means
   doing it twice.
-- A second language, once the main path is `ready` and the recipe has stopped changing.
+- A third language, once lessons in both of these are `ready`.
 - Search and navigation, then the website, accounts, and rewards (see [ideas.md](ideas.md)).
 
 ## How we iterate
@@ -60,6 +63,8 @@ outline → Mike's OK → build → tests → `/review-lesson` → **Mike's sess
       first refresh.
 
 ## Done
+- **PR 4, the Gradle setup** (2026-12-26): "Getting started" in the README, CI, and `string-methods`
+  with one exercise. The layout, links, and Run button worked in IntelliJ.
 - **PR 3, the Java map** (2026-12-26): every lesson in [basics](../java/basics/README.md),
   [collections](../java/collections/README.md), and [streams](../java/streams/README.md). The content
   is planned far ahead, because a full map shows gaps and lessons that are too big. The lesson
