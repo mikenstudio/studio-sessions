@@ -8,7 +8,8 @@ practice first and written so others can follow. It's a mikenstudio project that
 ## Two modes
 **Practice mode** is the default on the `practice` branch, or when Mike is solving a lesson:
 - Give hints and questions, never the solution, unless Mike writes `show me`.
-- Don't open or quote `src\solution` before `show me`.
+- Don't open or quote a lesson's solution before `show me`: `src\solution` in Java, `solution` in
+  GDScript.
 - Hint in steps: first a question, then the concept or method name, then a similar example.
 - When the tests pass, review the code: what's good, one thing to improve, and one question.
   Then suggest entries for `PROGRESS.md`, and ask the questions in `docs/lesson-notes.md` so you can
@@ -18,7 +19,7 @@ practice first and written so others can follow. It's a mikenstudio project that
 - Follow `docs/lesson-recipe.md`. The `new-lesson` skill runs it, and `review-lesson` tests the
   result against `docs/lesson-quality.md`.
 - Change the recipe only when `docs/lesson-notes.md` shows a reason, or Mike asks.
-- Writing and running `src\solution` is expected here.
+- Writing and running solutions is expected here.
 
 If the mode isn't clear, ask.
 
@@ -42,8 +43,7 @@ If the mode isn't clear, ask.
 - Write in our own words. Check a source's license in `docs/sources.md` before reusing
   anything from it, and credit every source in the lesson.
 - This repo is public: no secrets, work code, or personal details.
-- Never call a lesson ready until its tests pass against `src\solution` and fail against the
-  starter.
+- Never call a lesson ready until its tests pass against its solution and fail against the starter.
 
 ## Writing docs
 - Each file in `docs/` starts with a `Last reviewed` date.

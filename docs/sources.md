@@ -32,6 +32,12 @@ When sources disagree, trust the official docs, then a test we can run.
 - [PostgreSQL docs](https://www.postgresql.org/docs/): the
   [PostgreSQL License](https://www.postgresql.org/about/licence/).
 - [TypeScript handbook](https://www.typescriptlang.org/docs/handbook/intro.html): CC BY 4.0.
+- [Godot docs](https://docs.godotengine.org/en/4.8/): CC BY 3.0, credited to "Juan Linietsky, Ariel
+  Manzur and the Godot community". The class reference is MIT. Both are stated in the
+  [docs repo](https://github.com/godotengine/godot-docs#license). **Main source for GDScript.**
+- [Learn GDScript From Zero](https://github.com/GDQuest/learn-gdscript): code is MIT, and art is
+  CC BY 4.0. Its license doesn't mention the lesson text, so only read that. A beginner course in the
+  browser, useful for topic order.
 - [MDN](https://developer.mozilla.org/): text is CC BY-SA 2.5, so adapted text must keep that
   license. Link to it instead of adapting it. Newer code samples are CC0, free to use.
 

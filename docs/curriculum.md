@@ -5,7 +5,7 @@ Last reviewed: 2026-12-26
 A menu, not a schedule: skip anything you know. [PLAN.md](PLAN.md) says what's being built. Each
 lesson gets its sources checked when it's written.
 
-Jump to: [Java](#java) · [Spring](#spring-and-testing) · [SQL](#sql-and-transactions) ·
+Jump to: [Java](#java) · [GDScript](#gdscript) · [Spring](#spring-and-testing) · [SQL](#sql-and-transactions) ·
 [TypeScript](#typescript) · [RxJS](#rxjs-and-angular) · [Concurrency](#java-concurrency) ·
 [More](#more-candidates)
 
@@ -24,6 +24,10 @@ Java is new. Each lesson defines just the types it needs and still runs alone.
 
 **Split on 2026-12-26, to keep one idea per lesson:** `modern-java` became `enums-and-switch` and
 `records`. `collections-refresher` and `streams-basics` became the first lessons of their sections.
+
+## GDScript
+[GDScript basics](../gdscript/basics/README.md): six lessons from a first variable to signals, for
+complete beginners.
 
 ## Spring and testing
 - Controller, service, repository: what goes where
@@ -60,4 +64,4 @@ Java is new. Each lesson defines just the types it needs and still runs alone.
 - Fork/join, last, since it's rarely written directly in Spring work
 
 ## More candidates
-Git, HTTP and REST, CSS layout, algorithms and data structures, Python, and GDScript.
+Git, HTTP and REST, CSS layout, algorithms and data structures, and Python.

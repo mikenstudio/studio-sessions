@@ -188,7 +188,7 @@ static int total(Ticket ticket) {
 (1 VIP seat, 50), and `returnsZeroForNoSeats`.
 
 ## Java details
-Everything above works for any language. A second language gets its own section like this one.
+Everything above works for any language. Each language gets its own section like this one.
 - An unfinished method throws `UnsupportedOperationException`, and its message starts with its
   `TODO`, such as `TODO 3: total`. `checkStarter` looks for that.
 - Tests use JUnit, one test class per lesson, with a `@Nested` group for each exercise.
@@ -201,11 +201,24 @@ Everything above works for any language. A second language gets its own section 
 - Folders are in [architecture.md](architecture.md#folders-decided-2026-12-26). Versions are there
   too.
 
+## GDScript details
+- An unfinished function calls `push_error("TODO 1: take_damage")`, then returns a value of the right
+  type. The test runner looks for that `TODO`.
+- Tests are functions in `tests.gd` named `test_<exercise number>_<what it checks>`. Each calls
+  `check.equal(actual, expected, hint)`.
+- Don't use `class_name` in lesson files. The starter and the solution would claim the same name.
+- The Run button comes from `gdscript/.run/<lesson>.run.xml`. Copy one, and change both names.
+- Lessons with something to look at use a small scene and a "what you should see" list, not tests.
+- These lessons are for beginners, so explain words like *function* and *type* the first time.
+- Commit the `.uid` file that Godot makes beside each script. Godot uses it to track the file.
+
 ## Ready checklist
 A full lesson can merge as `draft` once everything but the last item is done. The last one makes it
 `ready`. A one-exercise trial can merge as `draft` without the last two.
-- [ ] All tests pass against the solution. In Java: `.\gradlew.bat test -Psolution`
-- [ ] Every test fails against the starter. In Java: `.\gradlew.bat checkStarter`
+- [ ] All tests pass against the solution. In Java: `.\gradlew.bat test -Psolution`.
+  In GDScript: `.\test.ps1 -Solution`
+- [ ] Every test fails against the starter. In Java: `.\gradlew.bat checkStarter`.
+  In GDScript: `.\test.ps1 -CheckStarter`
 - [ ] The section's `README.md` links to it, and its Run button works.
 - [ ] The example was run, and the output shown is real.
 - [ ] Each claim about the language matches the official docs or a test.

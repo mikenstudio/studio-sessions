@@ -3,7 +3,8 @@
 Short, hands-on programming lessons. Read one page, make the failing tests pass, get a review,
 and come back a week later to the parts you missed.
 
-**Status:** trying out the first lesson, in [Java basics](java/basics/README.md). The rest are planned.
+**Status:** trying out the first lessons, in [Java basics](java/basics/README.md) and
+[GDScript basics](gdscript/basics/README.md). The rest are planned.
 
 ## How a session works
 1. **Read** the lesson: one idea, one example that shows the thinking, and one common mistake.
@@ -15,6 +16,9 @@ and come back a week later to the parts you missed.
 A session takes 30 to 45 minutes.
 
 ## Getting started
+**For GDScript,** open only the `gdscript` folder in Rider and follow
+[its README](gdscript/README.md). The steps below are for Java.
+
 You need **JDK 25** (check with `java -version`) and IntelliJ IDEA. Gradle comes with the project.
 1. Clone the repo, then choose **File > Open** in IntelliJ and pick the `studio-sessions` folder.
 2. Wait for the Gradle import to finish. If it asks for a JDK, choose 25.
@@ -39,6 +43,7 @@ Or use the terminal, from the main folder:
 ## Find your way around
 - Java lessons, in order: [basics](java/basics/README.md),
   [collections](java/collections/README.md), and [streams](java/streams/README.md)
+- GDScript lessons: [setup](gdscript/README.md) and [basics](gdscript/basics/README.md)
 - [Curriculum](docs/curriculum.md): every lesson, planned and finished
 - [Plan](docs/PLAN.md): what's being built now and next
 - [Lesson recipe](docs/lesson-recipe.md): how a lesson is made

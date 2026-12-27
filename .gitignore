@@ -14,3 +14,6 @@ dist/
 
 # Claude Code settings for one machine
 .claude/settings.local.json
+
+# Godot
+.godot/

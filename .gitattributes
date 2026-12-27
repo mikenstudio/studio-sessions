@@ -4,3 +4,4 @@
 *.jar binary
 # Collapsed in GitHub diffs, so a PR doesn't spoil the answers.
 **/src/solution/** linguist-generated
+gdscript/**/solution/** linguist-generated
