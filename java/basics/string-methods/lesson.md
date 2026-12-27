@@ -82,8 +82,11 @@ if (separator == -1) {
 - `text.substring(start, end)`: from `start` up to `end`, without the character at `end`
 
 ## Your turn
-Open `src/main/java/StringMethods.java`. Then run `StringMethodsTest` with its green arrow, or use
-the terminal in the main project folder:
+Open [StringMethods.java](src/main/java/StringMethods.java). To run its tests in IntelliJ, pick
+**string-methods** beside the Run button once, then press `Shift+F10` from any file. The tests are in
+[StringMethodsTest.java](src/test/java/StringMethodsTest.java).
+
+Or use the terminal in the main project folder:
 
 ```powershell
 .\gradlew.bat :basics:string-methods:test

@@ -1,3 +1,7 @@
+/**
+ * Run the tests: pick "string-methods" beside the Run button, then press Shift+F10.
+ * See the tests: click the class name below, then press Ctrl+Shift+T.
+ */
 class StringMethods {
 
     /**

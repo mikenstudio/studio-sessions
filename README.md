@@ -21,7 +21,11 @@ You need **JDK 25** (check with `java -version`) and IntelliJ IDEA. Gradle comes
 2. Wait for the Gradle import to finish. If it asks for a JDK, choose 25.
 3. Open [java/basics/README.md](java/basics/README.md) and pick a lesson.
 4. Read its `lesson.md`, then edit the file in `src/main/java`.
-5. Open the file in `src/test/java` and click the green arrow beside the class or one test.
+5. Pick the lesson's name beside the Run button, then press `Shift+F10`. After that, `Shift+F10` runs
+   its tests again from any file.
+
+To run one test, press `Ctrl+Shift+T` on the class name to jump to the tests, then click the green
+arrow beside the one you want.
 
 Or use the terminal, from the main folder:
 
