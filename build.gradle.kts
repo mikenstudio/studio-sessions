@@ -42,31 +42,35 @@ subprojects {
         }
     }
 
-    // CI runs this so an answer can't reach main by accident: every starter test has to fail.
+    // CI runs this so an answer can't reach main by accident: every starter test has to fail
+    // with its TODO error. A wrong answer fails too, but with a different error.
     val testSources = the<SourceSetContainer>()["test"]
     tasks.register<Test>("checkStarter") {
         group = "verification"
-        description = "Fails if any test passes against the starter."
+        description = "Fails unless every starter test stops at its TODO."
         testClassesDirs = testSources.output.classesDirs
         classpath = testSources.runtimeClasspath
         // The failures are expected, so they don't stop the build or fill the log.
         ignoreFailures = true
         testLogging { setEvents(emptyList<String>()) }
 
-        val passed = mutableListOf<String>()
+        val notBlank = mutableListOf<String>()
         addTestListener(object : TestListener {
             override fun beforeSuite(suite: TestDescriptor) = Unit
             override fun afterSuite(suite: TestDescriptor, result: TestResult) = Unit
             override fun beforeTest(test: TestDescriptor) = Unit
             override fun afterTest(test: TestDescriptor, result: TestResult) {
-                if (result.resultType == TestResult.ResultType.SUCCESS) {
-                    passed += "${test.className}.${test.name}"
+                // assertThrows and assertDoesNotThrow wrap the TODO error, so look at the causes too.
+                // Passed and skipped tests have no error, so they're reported as well.
+                val errors = generateSequence(result.exception) { it.cause }
+                if (errors.none { it.message.orEmpty().startsWith("TODO") }) {
+                    notBlank += "${test.className}.${test.name}"
                 }
             }
         })
         doLast {
-            if (passed.isNotEmpty()) {
-                throw GradleException("These tests pass before the exercise is done: $passed")
+            if (notBlank.isNotEmpty()) {
+                throw GradleException("These tests should fail with a TODO error: $notBlank")
             }
         }
     }

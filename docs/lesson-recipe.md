@@ -189,7 +189,8 @@ static int total(Ticket ticket) {
 
 ## Java details
 Everything above works for any language. A second language gets its own section like this one.
-- An unfinished method throws `UnsupportedOperationException`, and its message names the `TODO`.
+- An unfinished method throws `UnsupportedOperationException`, and its message starts with its
+  `TODO`, such as `TODO 3: total`. `checkStarter` looks for that.
 - Tests use JUnit, one test class per lesson, with a `@Nested` group for each exercise.
 - The Run button comes from `.run/<lesson>.run.xml`. Copy one from another lesson, and change its
   name and its task.

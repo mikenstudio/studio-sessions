@@ -14,8 +14,8 @@ Java comes first, to prove the formula. Other languages reuse it once it works.
 it on `practice`.
 - **So far:** the layout, links, and Run button worked in IntelliJ.
 - **Why `string-methods`:** it needs no other lesson, so the trial tests the layout and nothing else.
-- **CI checks both ways:** the solution passes every test, and no starter test passes. The second
-  check catches an answer that reaches `main` by accident.
+- **CI checks both ways:** the solution passes every test, and every starter test stops at its
+  `TODO`. The second check catches an answer that reaches `main` by accident.
 - **What it can judge:** the layout, the page, and the failure messages. One warm-up can't show
   whether the help fades well.
 

@@ -70,8 +70,8 @@ checked: 2026-12-26           # last checked against its sources
 ## Solutions sit beside the starters (decided 2026-12-26)
 - **Chosen: `src/solution`.** A Gradle option swaps it in for `src/main`, and CI runs the tests
   against it. Wrong tests are caught, and `main` stays green although the starters fail.
-- **CI also runs `checkStarter`,** which fails if any starter test passes. It catches an answer that
-  was committed to `main` by accident.
+- **CI also runs `checkStarter`,** which fails unless every starter test stops at its `TODO` error. It
+  catches an answer committed to `main` by accident, even a wrong one.
 - Ruled out: a solutions branch. It drifts from `main` as lessons change.
 - The cost: the answer is one click away. The practice rule in `CLAUDE.md` covers Claude.
 

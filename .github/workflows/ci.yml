@@ -41,5 +41,5 @@ jobs:
       - name: Solutions pass every test
         run: ./gradlew test -Psolution --continue
 
-      - name: Starters fail every test
+      - name: Starters are still blank
         run: ./gradlew checkStarter --continue
