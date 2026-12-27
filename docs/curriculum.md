@@ -5,51 +5,25 @@ Last reviewed: 2026-12-26
 A menu, not a schedule: skip anything you know. [PLAN.md](PLAN.md) says what's being built. Each
 lesson gets its sources checked when it's written.
 
-Jump to: [Java basics](#java-basics) · [Path to streams](#path-to-streams) ·
-[Collections](#java-collections) · [Streams](#java-streams) ·
-[Spring](#spring-and-testing) · [SQL](#sql-and-transactions) · [TypeScript](#typescript) ·
-[RxJS](#rxjs-and-angular) · [Concurrency](#java-concurrency) · [More](#more-candidates)
+Jump to: [Java](#java) · [Spring](#spring-and-testing) · [SQL](#sql-and-transactions) ·
+[TypeScript](#typescript) · [RxJS](#rxjs-and-angular) · [Concurrency](#java-concurrency) ·
+[More](#more-candidates)
 
-## Java basics
-The outline is in [java/basics](../java/basics/README.md), the folder you open to do the lessons.
-Its order was checked against [dev.java](https://dev.java/learn/) and
+## Java
+Each section's outline is in the folder you open to do its lessons:
+1. [Java basics](../java/basics/README.md): text, numbers, flow, objects, errors, and the library
+2. [Java collections](../java/collections/README.md): lists, sets, maps, and queues
+3. [Java streams](../java/streams/README.md): lambdas first, then streams
+
+**The main path** is the lessons marked ⭐, from `string-methods` to `filter-and-map`. The rest fill in
+what you miss. The topics and their order were checked against [dev.java](https://dev.java/learn/) and
 [MOOC.fi](https://java-programming.mooc.fi/).
 
-## Path to streams
-1. `modern-java`: records, enums, and `switch` expressions. After this, you can use a record
-   and an enum to drive a `switch`.
-2. `collections-refresher`: arrays, `List`, `Set`, and `Map`: which to pick, how to loop,
-   and what can't be changed.
-3. `lambdas`: functional interfaces, method references, and sorting with `Comparator`.
-   Every stream method takes one of these.
-4. `streams-basics`: filter, map, sort, reduce, group, and `flatMap`.
+Every Java lesson is set in one small music venue, with songs, artists, and tickets, so only the
+Java is new. Each lesson defines just the types it needs and still runs alone.
 
-All four are set in one small music venue, with songs, artists, and tickets, so only the Java is
-new. Each lesson defines just the types it needs and still runs alone.
-
-`modern-java` was narrowed on 2026-12-26 to follow the recipe's "one idea" rule. It's also in Java
-basics, where strings and the rest of its old topics are.
-
-## Java collections
-- Arrays and the `Arrays` class
-- `ArrayList`, and why `LinkedList` is rarely the answer
-- `HashSet`, `LinkedHashSet`, and `TreeSet`
-- `HashMap`: `getOrDefault`, `merge`, and `computeIfAbsent`
-- `Deque` as a stack and a queue; `PriorityQueue`
-- Unmodifiable collections and copies
-- Iterators, and removing while looping
-- Choosing by cost: a first look at Big O
-
-## Java streams
-- Creating streams, including `IntStream`
-- Lazy evaluation: what runs, and when
-- `reduce` or `collect`
-- Collectors: `groupingBy`, `partitioningBy`, `toMap`, and `teeing`
-- `flatMap` and `mapMulti`
-- `Optional` with streams
-- Gatherers (final in Java 24)
-- When a loop is better
-- Parallel streams, and why they're rarely needed
+**Split on 2026-12-26, to keep one idea per lesson:** `modern-java` became `enums-and-switch` and
+`records`. `collections-refresher` and `streams-basics` became the first lessons of their sections.
 
 ## Spring and testing
 - Controller, service, repository: what goes where

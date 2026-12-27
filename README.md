@@ -3,8 +3,8 @@
 Short, hands-on programming lessons. Read one page, make the failing tests pass, get a review,
 and come back a week later to the parts you missed.
 
-**Status:** planning. The first lessons are
-[Java basics](java/basics/README.md), starting with strings.
+**Status:** planning. The first lessons are [Java basics](java/basics/README.md), starting with
+strings.
 
 ## How a session works
 1. **Read** the lesson: one idea, one example that shows the thinking, and one common mistake.
@@ -16,7 +16,8 @@ and come back a week later to the parts you missed.
 A session takes 30 to 45 minutes.
 
 ## Find your way around
-- [Java basics](java/basics/README.md): the first section, and its lessons in order
+- Java lessons, in order: [basics](java/basics/README.md),
+  [collections](java/collections/README.md), and [streams](java/streams/README.md)
 - [Curriculum](docs/curriculum.md): every lesson, planned and finished
 - [Plan](docs/PLAN.md): what's being built now and next
 - [Lesson recipe](docs/lesson-recipe.md): how a lesson is made

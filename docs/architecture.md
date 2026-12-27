@@ -19,8 +19,8 @@ java/
       src/main/java/     starters with TODOs
       src/test/java/     the tests
       src/solution/java/ the reference solution
+  collections/
   streams/
-    streams-basics/
 docs/
 ```
 
