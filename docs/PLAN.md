@@ -9,15 +9,10 @@ the heavy lifting. It's for me first, and written so it can be shared.
 Java comes first, to prove the formula. Other languages reuse it once it works.
 
 ## Now
-**PR 3, the Java map:** every lesson in [basics](../java/basics/README.md),
-[collections](../java/collections/README.md), and [streams](../java/streams/README.md), and the
-[route a learner takes](architecture.md#the-route-a-learner-takes-decided-2026-12-26). The content is
-planned far ahead, because a full map shows gaps and lessons that are too big. The lesson format
-isn't, because only a session can improve it.
-
 **PR 4, a one-exercise trial:** the Gradle setup, "Getting started" in the README, CI, and
 `string-methods` with its worked example and **one** exercise. It merges as `draft`, and Mike tries
 it on `practice`.
+- **So far:** the layout, links, and Run button worked in IntelliJ.
 - **Why `string-methods`:** it needs no other lesson, so the trial tests the layout and nothing else.
 - **CI checks both ways:** the solution passes every test, and no starter test passes. The second
   check catches an answer that reaches `main` by accident.
@@ -65,6 +60,10 @@ outline → Mike's OK → build → tests → `/review-lesson` → **Mike's sess
       first refresh.
 
 ## Done
+- **PR 3, the Java map** (2026-12-26): every lesson in [basics](../java/basics/README.md),
+  [collections](../java/collections/README.md), and [streams](../java/streams/README.md). The content
+  is planned far ahead, because a full map shows gaps and lessons that are too big. The lesson
+  format isn't, because only a session can improve it.
 - **PR 2, the lesson formula** (2026-12-26): a clearer recipe, a quality guide, session notes, and a
   `review-lesson` skill.
 - **PR 1, planning docs** (2026-12-26): the plan, curriculum, sources, recipe, and ideas.

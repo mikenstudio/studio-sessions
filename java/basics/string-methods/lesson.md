@@ -81,6 +81,9 @@ if (separator == -1) {
 - `text.substring(start)`: from `start` to the end
 - `text.substring(start, end)`: from `start` up to `end`, without the character at `end`
 
+You may think of `split`, which cuts text into pieces. It works here too, and `string-cleanup` will
+teach it. Practice these two first.
+
 ## Your turn
 Open [StringMethods.java](src/main/java/StringMethods.java). To run its tests in IntelliJ, pick
 **string-methods** beside the Run button once, then press `Shift+F10` from any file. The tests are in

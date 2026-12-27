@@ -3,8 +3,7 @@
 Short, hands-on programming lessons. Read one page, make the failing tests pass, get a review,
 and come back a week later to the parts you missed.
 
-**Status:** planning. The first lessons are [Java basics](java/basics/README.md), starting with
-strings.
+**Status:** trying out the first lesson, in [Java basics](java/basics/README.md). The rest are planned.
 
 ## How a session works
 1. **Read** the lesson: one idea, one example that shows the thinking, and one common mistake.

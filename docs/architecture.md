@@ -27,7 +27,7 @@ docs/
 - **No numbers in folder names.** The order is in the lesson's header, so a new lesson can go
   between two others without renaming anything.
 - **Each lesson is a small Gradle project,** so one lesson runs alone:
-  `.\gradlew.bat :basics:string-methods:test`. PR 4 tests this layout.
+  `.\gradlew.bat :basics:string-methods:test`. Gradle finds any folder with a `lesson.md`.
 
 ## The route a learner takes (decided 2026-12-26)
 Each stop answers one question and points to the next:
@@ -36,13 +36,15 @@ Each stop answers one question and points to the next:
 3. **Section `README.md`:** which lesson do I do?
 4. **`lesson.md`:** what's the idea, and which file do I edit?
 5. **The starter:** one Java file, with a `TODO` comment for each exercise.
-6. **The tests:** click the green arrow, or run the command. A failure names the `TODO` or points at
-   the cause.
+6. **The tests:** press `Shift+F10` from any file, or run the command. A failure names the `TODO` or
+   points at the cause.
 
 - **Chosen: a page plus a Java file.** The page can have a diagram, hidden hints, and a cheat sheet.
   The Java file has only what you need while typing.
 - Ruled out: the whole lesson in Java comments, which are hard to read at length and can't hide a
   hint.
+- **Chosen: a shared run configuration per lesson,** in `.run/`, so one key runs the tests without
+  leaving the exercise. Ruled out: our own IntelliJ plugin, which would need upkeep to do the same.
 - **The section's outline is its `README.md`,** so the guide and the list can't disagree. It's kept
   by hand until the index script can build the finished part from the lesson headers.
 
@@ -68,6 +70,8 @@ checked: 2026-12-26           # last checked against its sources
 ## Solutions sit beside the starters (decided 2026-12-26)
 - **Chosen: `src/solution`.** A Gradle option swaps it in for `src/main`, and CI runs the tests
   against it. Wrong tests are caught, and `main` stays green although the starters fail.
+- **CI also runs `checkStarter`,** which fails if any starter test passes. It catches an answer that
+  was committed to `main` by accident.
 - Ruled out: a solutions branch. It drifts from `main` as lessons change.
 - The cost: the answer is one click away. The practice rule in `CLAUDE.md` covers Claude.
 
